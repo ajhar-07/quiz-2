@@ -1,0 +1,36 @@
+*{padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-size: 18px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+
+body{display: flex;
+align-items: center;
+justify-content: center;
+height: 100vh;
+background-color: black;}
+
+.container{display: flex;
+flex-direction: column;
+text-align: center;
+padding: 20px;
+background-color: rgb(3, 40, 110);
+width: 350px;
+border-radius: 12px;
+box-shadow: 2px 3px 10px rgba(255, 68, 0, 0.609);}
+
+.container input,.qstn{margin: 10px 0;}
+
+.container input,.btn{padding: 10px;
+border-radius: 8px;
+outline: none;
+border: none;}
+
+p{color: white;}
+
+h3{color: crimson;}
+
+.btn{background-color: orangered;
+color: white;
+font-size: 18px;
+font-weight: bold;}
